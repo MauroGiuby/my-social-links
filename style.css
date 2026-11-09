@@ -19,6 +19,13 @@
   box-sizing: border-box;
 }
 
+.aldrich-regular {
+  font-family: "Aldrich", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
 body {
   margin: 0;
   padding: 1rem;
