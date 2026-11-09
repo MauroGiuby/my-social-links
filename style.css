@@ -2,12 +2,10 @@
   /* colors */
   --orange: hsl(39, 100%, 50%);
   --white: hsl(0, 0%, 100%);
-  --grey-400: hsl(0, 0%, 65%);
   --grey-700: hsl(0, 0%, 20%);
   --grey-800: hsl(0, 0%, 12%);
   --grey-900: hsl(0, 0%, 8%);
 
-  
   /* Font settings */
   --font-family-base: 'Manrope', sans-serif;
   --font-family-display: 'Aldrich', sans-serif;
