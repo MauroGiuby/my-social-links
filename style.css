@@ -2,12 +2,15 @@
   /* colors */
   --orange: hsl(39, 100%, 50%);
   --white: hsl(0, 0%, 100%);
+  --grey-400: hsl(0, 0%, 65%);
   --grey-700: hsl(0, 0%, 20%);
   --grey-800: hsl(0, 0%, 12%);
   --grey-900: hsl(0, 0%, 8%);
 
+  
   /* Font settings */
-  --font-family-base: 'Inter', sans-serif;
+  --font-family-base: 'Manrope', sans-serif;
+  --font-family-display: 'Aldrich', sans-serif;
   --font-weight-regular: 400;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
@@ -19,19 +22,17 @@
   box-sizing: border-box;
 }
 
-.aldrich-regular {
-  font-family: "Aldrich", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+h1 {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-regular); /* Aldrich esiste solo in 400 */
 }
-
 
 body {
   margin: 0;
   padding: 1rem;
   font-family: var(--font-family-base);
   font-weight: var(--font-weight-regular);
-  background-color: var(--grey-900);
+  background-color: var(--grey-700);
   color: var(--white);
   min-height: 100vh;
   /* centrare l'intera card */
@@ -52,9 +53,11 @@ body {
 }
 
 .avatar img {
-  border-radius: 50%;
   width: 80px;
-  height: auto;
+  height: 80px;          /* stessa misura della larghezza */
+  border-radius: 50%;
+  object-fit: cover;     /* ritaglia la foto senza deformarla */
+  object-position: center 30%; /* regola la parte che resta visibile */
 }
 
 .title {
